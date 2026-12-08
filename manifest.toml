@@ -7,7 +7,7 @@ name = "AdGuard Home"
 description.en = "Network-wide ads & trackers blocking DNS server"
 description.fr = "Serveur DNS, bloqueur de publicités et trackers"
 
-version = "1.0.1~ynh1"
+version = "1.0.2~ynh1"
 
 maintainers = [ "ddataa", "OniriCorpe" ]
 
@@ -69,14 +69,14 @@ type = "boolean"
 
 [resources]
     [resources.sources.main]
-    i386.sha256 = "262b63aa0d5c5f6faa4241cf977288e6fa94bfdede04685284d26ed158e512c3"
-    i386.url = "https://github.com/AdguardTeam/AdGuardHome/releases/download/v1.0.1/AdGuardHome_linux_386.tar.gz"
-    amd64.sha256 = "5e5fefff5b3126b38d5669d8a3b60b3f65d5ad94ba7464f84dd9737d8c3cc2f4"
-    amd64.url = "https://github.com/AdguardTeam/AdGuardHome/releases/download/v1.0.1/AdGuardHome_linux_amd64.tar.gz"
-    arm64.sha256 = "65f64d207757b6335a79cae2c4de5576c61d42baefd09486dab4df8102ffd34e"
-    arm64.url = "https://github.com/AdguardTeam/AdGuardHome/releases/download/v1.0.1/AdGuardHome_linux_arm64.tar.gz"
-    armhf.sha256 = "2cfdfaf4c56f038d2c45b4dfb4bfca3976014f0e70a605d195edff9415663a51"
-    armhf.url = "https://github.com/AdguardTeam/AdGuardHome/releases/download/v1.0.1/AdGuardHome_linux_armv7.tar.gz"
+    i386.sha256 = "c8304da5d6485d44a7ebd5a494f86ec26320a9c3dd2d80a7b28cf43b4c36aa10"
+    i386.url = "https://github.com/AdguardTeam/AdGuardHome/releases/download/v1.0.2/AdGuardHome_linux_386.tar.gz"
+    amd64.sha256 = "65272303eebdbf85f12a752e3c6e779c2761aa77f98ee03f9ff20134314fec2c"
+    amd64.url = "https://github.com/AdguardTeam/AdGuardHome/releases/download/v1.0.2/AdGuardHome_linux_amd64.tar.gz"
+    arm64.sha256 = "811d8c8a0ef66cc2950b98b0becf62d2f065b0306d2d8b5fba4f60c763ea0835"
+    arm64.url = "https://github.com/AdguardTeam/AdGuardHome/releases/download/v1.0.2/AdGuardHome_linux_arm64.tar.gz"
+    armhf.sha256 = "4b201f55f605b628f0e6a0d212fdafe34bc4fcf1a366fd67820a7c1823e331d2"
+    armhf.url = "https://github.com/AdguardTeam/AdGuardHome/releases/download/v1.0.2/AdGuardHome_linux_armv7.tar.gz"
     in_subdir = 2
 
     autoupdate.asset.i386 = "^AdGuardHome_linux_386.tar.gz$"
