@@ -124,8 +124,8 @@ filters:
     name: AdAway Default Blocklist
     id: 2
   - enabled: true
-    url: https://www.malwaredomainlist.com/hostslist/hosts.txt
-    name: MalwareDomainList.com Hosts List
+    url: https://netapi.com/api2/netapi-compromised-domains-adblock.txt
+    name: NetAPI compromised domains
     id: 3
 whitelist_filters: []
 user_rules: []
