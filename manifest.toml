@@ -102,6 +102,7 @@ allow_email = true
 [resources.install_dir]
 
 [resources.permissions]
+main.auth_header = false
 api.allowed = "visitors"
 api.auth_header = true
 api.protected = true
